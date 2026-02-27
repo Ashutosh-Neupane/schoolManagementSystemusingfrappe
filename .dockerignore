@@ -1,0 +1,8 @@
+student_management/
+*.md
+.git
+.gitignore
+*.pyc
+__pycache__
+.DS_Store
+*.log
