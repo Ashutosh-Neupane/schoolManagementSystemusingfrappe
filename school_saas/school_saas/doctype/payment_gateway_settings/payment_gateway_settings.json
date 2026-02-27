@@ -1,0 +1,155 @@
+{
+ "actions": [],
+ "creation": "2024-01-01 00:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "esewa_section",
+  "enable_esewa",
+  "esewa_merchant_id",
+  "esewa_secret_key",
+  "column_break_1",
+  "esewa_live_mode",
+  "khalti_section",
+  "enable_khalti",
+  "khalti_public_key",
+  "khalti_secret_key",
+  "column_break_2",
+  "khalti_live_mode",
+  "finepay_section",
+  "enable_finepay",
+  "finepay_merchant_id",
+  "finepay_api_key",
+  "column_break_3",
+  "finepay_live_mode"
+ ],
+ "fields": [
+  {
+   "fieldname": "esewa_section",
+   "fieldtype": "Section Break",
+   "label": "eSewa Configuration"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_esewa",
+   "fieldtype": "Check",
+   "label": "Enable eSewa"
+  },
+  {
+   "depends_on": "enable_esewa",
+   "fieldname": "esewa_merchant_id",
+   "fieldtype": "Data",
+   "label": "eSewa Merchant ID"
+  },
+  {
+   "depends_on": "enable_esewa",
+   "fieldname": "esewa_secret_key",
+   "fieldtype": "Password",
+   "label": "eSewa Secret Key"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "depends_on": "enable_esewa",
+   "fieldname": "esewa_live_mode",
+   "fieldtype": "Check",
+   "label": "eSewa Live Mode"
+  },
+  {
+   "fieldname": "khalti_section",
+   "fieldtype": "Section Break",
+   "label": "Khalti Configuration"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_khalti",
+   "fieldtype": "Check",
+   "label": "Enable Khalti"
+  },
+  {
+   "depends_on": "enable_khalti",
+   "fieldname": "khalti_public_key",
+   "fieldtype": "Data",
+   "label": "Khalti Public Key"
+  },
+  {
+   "depends_on": "enable_khalti",
+   "fieldname": "khalti_secret_key",
+   "fieldtype": "Password",
+   "label": "Khalti Secret Key"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "depends_on": "enable_khalti",
+   "fieldname": "khalti_live_mode",
+   "fieldtype": "Check",
+   "label": "Khalti Live Mode"
+  },
+  {
+   "fieldname": "finepay_section",
+   "fieldtype": "Section Break",
+   "label": "FinePay Configuration"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_finepay",
+   "fieldtype": "Check",
+   "label": "Enable FinePay"
+  },
+  {
+   "depends_on": "enable_finepay",
+   "fieldname": "finepay_merchant_id",
+   "fieldtype": "Data",
+   "label": "FinePay Merchant ID"
+  },
+  {
+   "depends_on": "enable_finepay",
+   "fieldname": "finepay_api_key",
+   "fieldtype": "Password",
+   "label": "FinePay API Key"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "depends_on": "enable_finepay",
+   "fieldname": "finepay_live_mode",
+   "fieldtype": "Check",
+   "label": "FinePay Live Mode"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2024-01-01 00:00:00",
+ "modified_by": "Administrator",
+ "module": "School SaaS",
+ "name": "Payment Gateway Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "School Admin",
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
