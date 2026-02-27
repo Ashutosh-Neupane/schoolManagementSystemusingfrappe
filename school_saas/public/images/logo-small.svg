@@ -1,0 +1,19 @@
+<svg width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+  <!-- Main Building -->
+  <rect x="10" y="18" width="20" height="17" fill="#2563eb" rx="1"/>
+  
+  <!-- Roof -->
+  <path d="M 8 18 L 20 10 L 32 18 Z" fill="#1e40af"/>
+  
+  <!-- Flag -->
+  <rect x="19" y="7" width="2" height="5" fill="#dc2626"/>
+  <path d="M 21 9 L 26 10.5 L 21 12 Z" fill="#dc2626"/>
+  
+  <!-- Windows -->
+  <rect x="13" y="21" width="4" height="4" fill="#dbeafe" rx="0.5"/>
+  <rect x="18" y="21" width="4" height="4" fill="#dbeafe" rx="0.5"/>
+  <rect x="23" y="21" width="4" height="4" fill="#dbeafe" rx="0.5"/>
+  
+  <!-- Door -->
+  <rect x="17" y="28" width="6" height="7" fill="#1e3a8a" rx="1"/>
+</svg>
