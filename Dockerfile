@@ -1,4 +1,4 @@
-FROM frappe/erpnext:v16.3.0
+FROM frappe/erpnext:v16.63.0
 
 USER root
 

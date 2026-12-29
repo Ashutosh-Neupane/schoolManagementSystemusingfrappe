@@ -87,7 +87,7 @@ services:
           bench new-site --mariadb-user-host-login-scope=% --admin-password=admin --db-root-password=admin --install-app erpnext --install-app school_saas --set-default school.local
         fi
         echo "Building frontend assets..."
-        export PATH="/home/frappe/.nvm/versions/node/v24.12.0/bin:$$PATH"
+        export PATH="/home/frappe/.nvm/current/bin:$$PATH"
         cd /home/frappe/frappe-bench && bench build --app frappe && bench build --app erpnext
 
   db:

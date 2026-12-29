@@ -265,7 +265,7 @@ school_saas/
 ## 🐳 Docker Files
 
 ### `Dockerfile`
-- Based on frappe/erpnext:v16.3.0
+- Based on frappe/erpnext:v16.63.0
 - Copies school_saas app
 - Installs app in bench
 
